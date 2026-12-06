@@ -73,6 +73,11 @@ ul.pt li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7
 .begrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .begrip div{background:var(--card-2);border-radius:8px;padding:9px 13px;font-size:.88rem}
 .begrip b{font-family:"STIX Two Text",Georgia,serif;font-size:.98rem;display:block}
+.fcard{margin-bottom:14px}
+.fcard .fx{font-family:"STIX Two Text",Georgia,serif;font-style:italic;font-size:1.2rem;background:var(--red-soft);border-left:3px solid var(--red);border-radius:0 8px 8px 0;padding:9px 14px;margin:8px 0 12px;overflow-x:auto;white-space:nowrap}
+.sym{display:grid;grid-template-columns:minmax(90px,max-content) minmax(0,1fr);gap:6px 16px;font-size:.92rem}
+.sym b{font-family:"IBM Plex Mono",monospace;font-size:.88rem;color:var(--blue)}
+.search{width:100%;max-width:460px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
 /* open vragen */
 .q{font-family:"STIX Two Text",Georgia,serif;font-size:1.28rem;line-height:1.4;margin:6px 0 16px}
 textarea{width:100%;min-height:170px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);resize:vertical;line-height:1.55}
@@ -148,6 +153,7 @@ table.t th:first-child,table.t td:first-child{text-align:left}
 
 <script src="data1.js"></script>
 <script src="data2.js"></script>
+<script src="data3.js"></script>
 <script>
 "use strict";
 // ---------- opslag ----------
@@ -177,13 +183,13 @@ $("#theme").onclick = () => {
 };
 
 // ---------- router ----------
-const ROUTES = [["start","Start"],["leren","Leren"],["open","Open vragen"],["mc","Meerkeuze"],["grafieken","Grafieken"],["rekenen","Rekenen"],["examen","Examensimulatie"]];
+const ROUTES = [["start","Start"],["leren","Leren"],["formules","Formules"],["open","Open vragen"],["mc","Meerkeuze"],["grafieken","Grafieken"],["rekenen","Rekenen"],["examen","Examensimulatie"]];
 function route() {
   const h = location.hash.replace(/^#\/?/, "").split(/[-\/]/);
   const r = ROUTES.some(x => x[0] === h[0]) ? h[0] : "start";
   $("#nav").innerHTML = ROUTES.map(([k, l]) => `<a href="#${k}" aria-current="${k === r}">${l}</a>`).join("");
   clearInterval(window._timer);
-  ({start: vStart, leren: vLeren, open: vOpen, mc: vMC, grafieken: vGraf, rekenen: vCalc, examen: vExam})[r](h.slice(1));
+  ({start: vStart, leren: vLeren, formules: vForm, open: vOpen, mc: vMC, grafieken: vGraf, rekenen: vCalc, examen: vExam})[r](h.slice(1));
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);
@@ -252,10 +258,38 @@ function vLeren(p) {
    <div>
     ${d.kern.map((k, i) => `<div class="card kern" id="k${i}" style="margin-bottom:14px"><h3>${k.kop}</h3><ul class="pt">${k.punten.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}
     <div class="card" id="beg"><h3 style="font-size:1.15rem;margin-bottom:12px">Begrippen</h3><div class="begrip">${d.begrippen.map(([t, x]) => `<div><b>${esc(t)}</b>${esc(x)}</div>`).join("")}</div></div>
-    <div class="row" style="margin-top:18px"><a class="btn" href="#open-${d.id}">Oefen de open vragen van ${d.kort}</a><a class="btn ghost" href="#mc-${d.id}">MC-quiz ${d.kort}</a></div>
+    <div class="row" style="margin-top:18px"><a class="btn" href="#open-${d.id}">Oefen de open vragen van ${d.kort}</a><a class="btn ghost" href="#mc-${d.id}">MC-quiz ${d.kort}</a><a class="btn ghost" href="#formules-${d.id}">Formules ${d.kort}</a></div>
    </div>
   </div>`;
   document.querySelectorAll("[data-go]").forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({behavior: "smooth", block: "start"}); });
+}
+
+
+// ---------- FORMULES ----------
+let FF = {d: "all", q: ""};
+function vForm(p) {
+  if (p[0]) FF.d = p[0];
+  $("#view").innerHTML = `<div class="eyebrow">Formules</div><h1 style="font-size:2rem;margin:6px 0 4px">Elke letter en afkorting uitgelegd</h1>
+  <p class="lead">Alle formules uit de cursus per deel. Onder elke formule staat wat elk symbool betekent. Zoek op een letter (bv. φ, κ, Yb, pdef) of een woord.</p>
+  <div class="row" style="margin-top:16px"><input class="search" id="fq" placeholder="Zoek een symbool of begrip ..." value="${esc(FF.q)}"></div>
+  <div class="pills"><button class="pill ${FF.d === "all" ? "on" : ""}" data-fd="all">Alle delen</button>${DELEN.map(x => `<button class="pill ${FF.d == x.id ? "on" : ""}" data-fd="${x.id}">${x.kort}</button>`).join("")}<button class="pill ${FF.d === "sym" ? "on" : ""}" data-fd="sym">Symbolenlijst A-Z</button></div>
+  <div id="flist"></div>`;
+  document.querySelectorAll("[data-fd]").forEach(b => b.onclick = () => { FF.d = b.dataset.fd; vForm([]); });
+  const inp = $("#fq"); inp.oninput = () => { FF.q = inp.value; drawForm(); };
+  drawForm();
+}
+function drawForm() {
+  const q = FF.q.trim().toLowerCase();
+  const hit = t => !q || t.toLowerCase().includes(q);
+  if (FF.d === "sym") {
+    const map = {};
+    FORMULES.forEach(f => f.s.forEach(([k, u]) => { const key = k + "|" + u; if (!map[key]) map[key] = {k, u, d: new Set()}; map[key].d.add(f.d); }));
+    const rows = Object.values(map).filter(r => hit(r.k + " " + r.u)).sort((a, b) => a.k.localeCompare(b.k, "nl", {sensitivity: "base"}));
+    $("#flist").innerHTML = `<div class="card"><p class="small" style="margin-bottom:12px">${rows.length} symbolen</p><div class="sym">${rows.map(r => `<b>${esc(r.k)}</b><span>${esc(r.u)} <span class="small">(deel ${[...r.d].join(", ")})</span></span>`).join("")}</div></div>`;
+    return;
+  }
+  const list = FORMULES.filter(f => (FF.d === "all" || f.d == FF.d) && hit(f.n + " " + f.f + " " + f.s.map(x => x.join(" ")).join(" ")));
+  $("#flist").innerHTML = list.length ? list.map(f => `<div class="card fcard"><div class="qhead"><h3 style="font-size:1.1rem">${esc(f.n)}</h3><span class="deelnum">DEEL ${f.d}</span></div><div class="fx">${f.f.split(/\s{3,}/).map(esc).join("<br>")}</div><div class="sym">${f.s.map(([k, u]) => `<b>${esc(k)}</b><span>${esc(u)}</span>`).join("")}</div></div>`).join("") : `<div class="card">Niets gevonden voor "${esc(FF.q)}".</div>`;
 }
 
 // ---------- OPEN VRAGEN ----------
