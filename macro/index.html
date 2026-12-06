@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Macrokompas 2025-2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#F4F6F3;--card:#FDFDFC;--card-2:#EEF1EC;--ink:#1B2228;--muted:#5C6A72;--line:#D9DFDA;--grid:rgba(39,86,143,.07);--red:#BE4438;--red-soft:rgba(190,68,56,.10);--blue:#27568F;--blue-soft:rgba(39,86,143,.10);--good:#2E7D4F;--good-soft:rgba(46,125,79,.12);--warn:#A86B12;--warn-soft:rgba(168,107,18,.12);--shadow:0 1px 2px rgba(27,34,40,.05),0 8px 24px rgba(27,34,40,.06)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#14181B;--card:#1C2226;--card-2:#232A2F;--ink:#E7EAE5;--muted:#97A4AB;--line:#2D3539;--grid:rgba(122,165,222,.06);--red:#DE7565;--red-soft:rgba(222,117,101,.14);--blue:#7AA5DE;--blue-soft:rgba(122,165,222,.14);--good:#5BB884;--good-soft:rgba(91,184,132,.16);--warn:#E0A84A;--warn-soft:rgba(224,168,74,.14);--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"Public Sans","Segoe UI",system-ui,sans-serif;font-size:16px;line-height:1.6;background:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),var(--paper);background-size:28px 28px,28px 28px,auto;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"STIX Two Text",Georgia,serif;margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+input,textarea,select{font:inherit;color:inherit}
+.mono{font-family:"IBM Plex Mono",Consolas,monospace}
+.topbar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1120px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:20px;height:58px}
+.brand{display:flex;align-items:center;gap:9px;font-family:"STIX Two Text",Georgia,serif;font-weight:700;font-size:1.12rem;white-space:nowrap}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:7px 12px;border-radius:7px;font-weight:500;font-size:.9rem;color:var(--muted);white-space:nowrap;text-decoration:none}
+.nav a:hover{color:var(--ink);background:var(--card-2)}
+.nav a[aria-current=true]{color:var(--blue);background:var(--blue-soft);font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 18px 80px}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600}
+.lead{color:var(--muted);max-width:62ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.g2{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;margin:8px 0 28px}
+.hero h1{font-size:clamp(2rem,4.6vw,2.9rem);margin:8px 0 12px}
+.split{display:flex;height:40px;border-radius:10px;overflow:hidden;font-weight:600;font-size:.9rem;margin:10px 0 6px}
+.split div{display:flex;align-items:center;justify-content:center;color:#fff}
+.split .o{background:var(--blue);flex:7}.split .m{background:var(--red);flex:3}
+:root[data-theme=dark] .split div{color:#12161a}
+.stat{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.stat div{flex:1;min-width:120px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px}
+.stat b{display:block;font-family:"IBM Plex Mono",monospace;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--muted)}
+.subkop{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:20px 0 10px}
+.deelnum{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;color:var(--blue);font-weight:600}
+.bar{height:6px;background:var(--card-2);border-radius:3px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.bar .b3{background:var(--good)}.bar .b2{background:var(--warn)}.bar .b1{background:var(--red)}
+.small{font-size:.82rem;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:9px;background:var(--blue);color:#fff;font-weight:600;font-size:.94rem;text-decoration:none}
+:root[data-theme=dark] .btn{color:#12161a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn,:root:not([data-theme=light]) .split div,:root:not([data-theme=light]) .pill.on{color:#12161a}}
+.btn:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:6px 12px;font-size:.85rem}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.pill{padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.86rem;font-weight:500;color:var(--muted)}
+.pill:hover{color:var(--ink)}
+.pill.on{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+:root[data-theme=dark] .pill.on{color:#12161a}
+ul.pt{margin:0;padding:0;list-style:none}
+ul.pt li{position:relative;padding-left:18px;margin-bottom:7px;font-size:.95rem}
+ul.pt li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--blue)}
+.kern h3{font-size:1.15rem;margin-bottom:10px}
+.study{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:start}
+.toc{position:sticky;top:80px;display:flex;flex-direction:column;gap:2px}
+.toc a{padding:6px 10px;border-radius:6px;font-size:.84rem;color:var(--muted);text-decoration:none;border-left:2px solid var(--line)}
+.toc a:hover{color:var(--ink);background:var(--card-2)}
+.begrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.begrip div{background:var(--card-2);border-radius:8px;padding:9px 13px;font-size:.88rem}
+.begrip b{font-family:"STIX Two Text",Georgia,serif;font-size:.98rem;display:block}
+/* open vragen */
+.q{font-family:"STIX Two Text",Georgia,serif;font-size:1.28rem;line-height:1.4;margin:6px 0 16px}
+textarea{width:100%;min-height:170px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);resize:vertical;line-height:1.55}
+.model{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:9px;border:1px solid var(--line);margin-bottom:8px;cursor:pointer;background:var(--card)}
+.chk input{margin-top:5px;width:17px;height:17px;accent-color:var(--good);flex-shrink:0}
+.chk.on{border-color:var(--good);background:var(--good-soft)}
+.tip{margin-top:12px;padding:11px 14px;border-radius:9px;background:var(--warn-soft);border-left:3px solid var(--warn);font-size:.9rem}
+.score{font-family:"IBM Plex Mono",monospace;font-weight:600}
+.rate{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.rate button{padding:9px 16px;border-radius:9px;border:1px solid var(--line);font-weight:600;font-size:.9rem;background:var(--card)}
+.rate .r1{color:var(--red);border-color:var(--red)}.rate .r1:hover,.rate .r1.on{background:var(--red-soft)}
+.rate .r2{color:var(--warn);border-color:var(--warn)}.rate .r2:hover,.rate .r2.on{background:var(--warn-soft)}
+.rate .r3{color:var(--good);border-color:var(--good)}.rate .r3:hover,.rate .r3.on{background:var(--good-soft)}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--line);margin-right:6px}
+.dot.s1{background:var(--red)}.dot.s2{background:var(--warn)}.dot.s3{background:var(--good)}
+.qlist{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.qlist a{display:flex;gap:6px;align-items:baseline;padding:8px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-size:.9rem;color:var(--ink);text-decoration:none}
+.qlist a:hover{border-color:var(--blue)}
+/* MC */
+.opt{display:flex;gap:12px;align-items:baseline;text-align:left;padding:12px 15px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:.95rem;width:100%;margin-bottom:9px}
+.opt:hover:not(:disabled){border-color:var(--blue);background:var(--blue-soft)}
+.opt:disabled{cursor:default}
+.opt .l{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;color:var(--muted)}
+.opt.ok{border-color:var(--good);background:var(--good-soft)}
+.opt.no{border-color:var(--red);background:var(--red-soft)}
+.uitleg{margin-top:10px;padding:12px 14px;border-radius:9px;background:var(--card-2);border-left:3px solid var(--good);font-size:.92rem}
+.uitleg.no{border-left-color:var(--red)}
+.prog{height:5px;background:var(--card-2);border-radius:3px;margin-bottom:18px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--red);transition:width .3s}
+/* grafieken */
+.gwrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;align-items:start}
+.glist{display:flex;flex-direction:column;gap:6px}
+.glist button{text-align:left;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:.88rem}
+.glist button.on{border-color:var(--blue);background:var(--blue-soft);font-weight:600}
+.panels{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.panels.one{max-width:620px}
+svg.diag{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+svg.diag text{font-family:"IBM Plex Mono",monospace;fill:var(--ink)}
+.steps{display:flex;gap:6px;margin:14px 0}
+.steps button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-weight:600;font-family:"IBM Plex Mono",monospace}
+.steps button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.steptext{font-size:.98rem;max-width:70ch;min-height:4.5em}
+/* rekenen */
+.calc label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.9rem;margin-bottom:8px}
+.calc input{width:110px;padding:6px 9px;border-radius:7px;border:1px solid var(--line);background:var(--card);text-align:right;font-family:"IBM Plex Mono",monospace}
+.calc .wide{width:100%;text-align:left}
+.res{margin-top:12px;padding:12px 14px;border-radius:9px;background:var(--blue-soft);font-size:.93rem}
+.res b{font-family:"IBM Plex Mono",monospace}
+table.t{border-collapse:collapse;width:100%;font-size:.85rem;margin-top:10px;font-variant-numeric:tabular-nums}
+table.t td,table.t th{padding:4px 8px;border-bottom:1px solid var(--line);text-align:right}
+table.t th:first-child,table.t td:first-child{text-align:left}
+/* examen */
+.timer{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;font-weight:600}
+.examq{margin-bottom:18px}
+.examq .tag{font-family:"IBM Plex Mono",monospace;font-size:.72rem;padding:2px 8px;border-radius:5px;font-weight:600}
+.tag.open{background:var(--blue-soft);color:var(--blue)}.tag.mc{background:var(--red-soft);color:var(--red)}
+.big{font-family:"STIX Two Text",Georgia,serif;font-size:3rem;font-weight:700}
+.footer{text-align:center;color:var(--muted);font-size:.78rem;padding:20px 18px 40px}
+.themebtn{border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:.85rem;color:var(--muted)}
+@media (max-width:900px){.study,.gwrap,.hero{grid-template-columns:minmax(0,1fr)}.toc{display:none}.g2{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-in">
+ <div class="brand"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="2" x2="4" y2="20" stroke="currentColor" stroke-width="1.4"/><line x1="4" y1="20" x2="22" y2="20" stroke="currentColor" stroke-width="1.4"/><line x1="6" y1="4" x2="20" y2="17" stroke="var(--red)" stroke-width="2" stroke-linecap="round"/><line x1="6" y1="17" x2="20" y2="4" stroke="var(--blue)" stroke-width="2" stroke-linecap="round"/></svg>Macrokompas</div>
+ <nav class="nav" id="nav" aria-label="Hoofdnavigatie"></nav>
+ <button class="themebtn" id="theme" title="Licht of donker thema">Thema</button>
+</div></div>
+<main class="wrap" id="view"></main>
+<div class="footer">Macro-economie AJ 2025-2026 · Thomas More · gebaseerd op de cursus van Prof. dr. Tim Buyse (docent Frank Vandromme). Studiehulp, geen officieel materiaal.</div>
+
+<script src="data1.js"></script>
+<script src="data2.js"></script>
+<script>
+"use strict";
+// ---------- opslag ----------
+const KEY = "macrokompas26";
+let S = {open: {}, mc: {}, exams: []};
+try { const r = localStorage.getItem(KEY); if (r) S = Object.assign(S, JSON.parse(r)); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// alle open vragen en MC-vragen met id
+const OPEN = [], MC = [];
+DELEN.forEach(d => {
+  d.open.forEach((q, i) => OPEN.push(Object.assign({id: d.id + "-" + i, deel: d.id}, q)));
+  d.mc.forEach((q, i) => MC.push(Object.assign({id: d.id + "m" + i, deel: d.id}, q)));
+});
+VOORBEELD.forEach((ex, k) => ex.vragen.forEach((q, i) => MC.push(Object.assign({id: "vb" + k + "-" + i, deel: k === 0 ? 0.5 : 5.5, vb: ex.titel}, q))));
+const status = id => (S.open[id] && S.open[id].r) || 0;
+
+// ---------- thema ----------
+(function(){ let t = null; try { t = localStorage.getItem(KEY + "-theme"); } catch(e){} if (t) document.documentElement.dataset.theme = t; })();
+$("#theme").onclick = () => {
+  const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  const n = dark ? "light" : "dark"; document.documentElement.dataset.theme = n;
+  try { localStorage.setItem(KEY + "-theme", n); } catch(e){}
+};
+
+// ---------- router ----------
+const ROUTES = [["start","Start"],["leren","Leren"],["open","Open vragen"],["mc","Meerkeuze"],["grafieken","Grafieken"],["rekenen","Rekenen"],["examen","Examensimulatie"]];
+function route() {
+  const h = location.hash.replace(/^#\/?/, "").split(/[-\/]/);
+  const r = ROUTES.some(x => x[0] === h[0]) ? h[0] : "start";
+  $("#nav").innerHTML = ROUTES.map(([k, l]) => `<a href="#${k}" aria-current="${k === r}">${l}</a>`).join("");
+  clearInterval(window._timer);
+  ({start: vStart, leren: vLeren, open: vOpen, mc: vMC, grafieken: vGraf, rekenen: vCalc, examen: vExam})[r](h.slice(1));
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+
+// ---------- START ----------
+function deelStats(id) {
+  const qs = OPEN.filter(q => q.deel === id); const c = [0,0,0,0];
+  qs.forEach(q => c[status(q.id)]++); return {n: qs.length, c};
+}
+function vStart() {
+  const tot = OPEN.length, done = OPEN.filter(q => status(q.id) === 3).length;
+  const mcDone = MC.filter(q => S.mc[q.id] && S.mc[q.id].ok).length;
+  const last = S.exams.slice(-1)[0];
+  $("#view").innerHTML = `
+  <div class="hero">
+   <div>
+    <div class="eyebrow">Macro-economie · AJ 2025-2026</div>
+    <h1>Train voor het examen zoals het echt is</h1>
+    <p class="lead">70% van het examen bestaat uit open vragen. Hier oefen je vooral dat: zelf een antwoord schrijven, vergelijken met een modelantwoord en je punten aftellen op een scoringslijst.</p>
+    <div class="row" style="margin-top:18px"><a class="btn" href="#open">Oefen open vragen</a><a class="btn ghost" href="#examen">Proefexamen</a></div>
+   </div>
+   <div class="card">
+    <div class="subkop" style="margin-top:0">Verdeling van het examen</div>
+    <div class="split"><div class="o">70% open vragen</div><div class="m">30% MC</div></div>
+    <p class="small">De proefexamens hier volgen dezelfde verdeling: 14 van de 20 punten komen uit open vragen.</p>
+   </div>
+  </div>
+  <div class="stat">
+   <div><b>${done}/${tot}</b><span>open vragen beheerst</span></div>
+   <div><b>${mcDone}/${MC.length}</b><span>MC-vragen juist</span></div>
+   <div><b>${last ? last.score.toFixed(1) + "/20" : "–"}</b><span>laatste proefexamen</span></div>
+  </div>
+  <div class="subkop">Per deel</div>
+  <div class="grid g3">${DELEN.map(d => { const s = deelStats(d.id); const w = k => (s.c[k] / s.n * 100) + "%"; return `
+   <div class="card">
+    <div class="deelnum">${d.kort.toUpperCase()}</div>
+    <h3 style="font-size:1.12rem;margin:4px 0 10px">${d.titel}</h3>
+    <div class="bar"><i class="b3" style="width:${w(3)}"></i><i class="b2" style="width:${w(2)}"></i><i class="b1" style="width:${w(1)}"></i></div>
+    <p class="small" style="margin-top:6px">${s.c[3]} goed · ${s.c[2]} half · ${s.c[1]} nog niet · ${s.c[0]} nieuw (van ${s.n})</p>
+    <div class="row" style="margin-top:12px"><a class="btn sm" href="#open-${d.id}">Open vragen</a><a class="btn sm ghost" href="#leren-${d.id}">Leerstof</a></div>
+   </div>`; }).join("")}</div>
+  <div class="subkop">Zo scoor je op een open vraag</div>
+  <div class="grid g2">
+   <div class="card"><h3 style="font-size:1.1rem;margin-bottom:10px">Het vaste stramien</h3><ul class="pt">
+    <li><b>Definieer</b> het begrip of de curve in één zin (bv. "De IS-curve geeft alle combinaties van i en Q waarvoor de goederenmarkt in evenwicht is").</li>
+    <li><b>Mechanisme</b> als pijlenketting: G ↑ → IS rechts → Q ↑ → geldvraag ↑ → i ↑ → I ↓ (crowding out).</li>
+    <li><b>Teken</b> de grafiek met benoemde assen, oude en nieuwe curves, evenwichtspunten (E0, E1) en hun waarden (Q0, Q1, i0, i1).</li>
+    <li><b>Besluit</b>: wat is er gebeurd met elke variabele, en wat is het verschil tussen korte en lange termijn?</li></ul></div>
+   <div class="card"><h3 style="font-size:1.1rem;margin-bottom:10px">Valkuilen die punten kosten</h3><ul class="pt">
+    <li>Beweging <b>langs</b> een curve verwarren met een <b>verschuiving</b> van de curve.</li>
+    <li>Vergeten dat er in een KT-evenwicht in AV-AA nog geen evenwicht is op de arbeidsmarkt.</li>
+    <li>"Procent" en "procentpunt" door elkaar halen.</li>
+    <li>Enkel het eindresultaat geven zonder de tussenstap (bv. Q' bij de oude rente).</li>
+    <li>Bij rekenvragen de formule niet eerst uitschrijven.</li></ul></div>
+  </div>`;
+}
+
+// ---------- LEREN ----------
+function vLeren(p) {
+  const id = +p[0] || 1, d = DELEN.find(x => x.id === id) || DELEN[0];
+  $("#view").innerHTML = `
+  <div class="eyebrow">Leerstof</div><h1 style="font-size:2rem;margin:6px 0 4px">${d.kort}: ${d.titel}</h1>
+  <div class="pills">${DELEN.map(x => `<a class="pill ${x.id === d.id ? "on" : ""}" href="#leren-${x.id}" style="text-decoration:none">${x.kort}</a>`).join("")}</div>
+  <div class="study">
+   <nav class="toc">${d.kern.map((k, i) => `<a href="#leren-${d.id}" data-go="k${i}">${k.kop}</a>`).join("")}<a href="#leren-${d.id}" data-go="beg">Begrippen</a></nav>
+   <div>
+    ${d.kern.map((k, i) => `<div class="card kern" id="k${i}" style="margin-bottom:14px"><h3>${k.kop}</h3><ul class="pt">${k.punten.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}
+    <div class="card" id="beg"><h3 style="font-size:1.15rem;margin-bottom:12px">Begrippen</h3><div class="begrip">${d.begrippen.map(([t, x]) => `<div><b>${esc(t)}</b>${esc(x)}</div>`).join("")}</div></div>
+    <div class="row" style="margin-top:18px"><a class="btn" href="#open-${d.id}">Oefen de open vragen van ${d.kort}</a><a class="btn ghost" href="#mc-${d.id}">MC-quiz ${d.kort}</a></div>
+   </div>
+  </div>`;
+  document.querySelectorAll("[data-go]").forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({behavior: "smooth", block: "start"}); });
+}
+
+// ---------- OPEN VRAGEN ----------
+let OQ = {list: [], i: 0, filter: "all", mode: "slim"};
+function buildOpenList() {
+  let l = OPEN.filter(q => OQ.filter === "all" || q.deel === +OQ.filter);
+  if (OQ.mode === "slim") { const pr = {1: 0, 0: 1, 2: 2, 3: 3}; l = l.slice().sort((a, b) => pr[status(a.id)] - pr[status(b.id)]); }
+  else if (OQ.mode === "random") l = shuffle(l);
+  OQ.list = l; OQ.i = 0;
+}
+function vOpen(p) {
+  if (p[0]) { OQ.filter = p[0]; }
+  buildOpenList();
+  if (window._goto) { OQ.i = Math.max(0, OQ.list.findIndex(x => x.id === window._goto)); window._goto = null; }
+  renderOpen();
+}
+function renderOpen() {
+  const q = OQ.list[OQ.i];
+  const d = q && DELEN.find(x => x.id === q.deel);
+  const st = q ? (S.open[q.id] || {}) : {};
+  $("#view").innerHTML = `
+  <div class="eyebrow">Open vragen · 70% van het examen</div>
+  <h1 style="font-size:2rem;margin:6px 0 4px">Schrijf eerst, kijk dan</h1>
+  <p class="lead">Schrijf je antwoord alsof het examen is (of zeg het luidop). Toon daarna het modelantwoord en vink elk punt aan dat je had. Elk punt staat voor één scorepunt.</p>
+  <div class="pills">
+   <button class="pill ${OQ.filter === "all" ? "on" : ""}" data-f="all">Alle delen</button>
+   ${DELEN.map(x => `<button class="pill ${OQ.filter == x.id ? "on" : ""}" data-f="${x.id}">${x.kort}</button>`).join("")}
+   <span style="width:12px"></span>
+   <button class="pill ${OQ.mode === "slim" ? "on" : ""}" data-m="slim" title="Eerst wat je nog niet kent">Zwakste eerst</button>
+   <button class="pill ${OQ.mode === "volgorde" ? "on" : ""}" data-m="volgorde">Volgorde</button>
+   <button class="pill ${OQ.mode === "random" ? "on" : ""}" data-m="random">Willekeurig</button>
+  </div>
+  ${q ? `<div class="card">
+   <div class="qhead"><span class="deelnum">${d.kort.toUpperCase()} · VRAAG ${OQ.i + 1} VAN ${OQ.list.length}</span><span class="small"><span class="dot s${status(q.id)}"></span>${["nieuw","nog niet","half","goed"][status(q.id)]}</span></div>
+   <div class="q">${esc(q.v)}</div>
+   <textarea id="ans" placeholder="Jouw antwoord: definitie, mechanisme (pijlen), grafiek in woorden, besluit ...">${esc(st.t || "")}</textarea>
+   <div class="row" style="margin-top:12px">
+    <button class="btn" id="show">Toon modelantwoord</button>
+    ${q.g ? `<a class="btn ghost" href="#grafieken-${Object.keys(GRAF).indexOf(q.g)}">Bekijk de grafiek stap voor stap</a>` : ""}
+   </div>
+   <div id="model"></div>
+  </div>
+  <div class="row" style="margin-top:14px;justify-content:space-between">
+   <button class="btn ghost" id="prev" ${OQ.i === 0 ? "disabled" : ""}>← Vorige</button>
+   <button class="btn ghost" id="next" ${OQ.i >= OQ.list.length - 1 ? "disabled" : ""}>Volgende →</button>
+  </div>
+  <div class="subkop">Alle vragen in deze selectie</div>
+  <div class="qlist">${OQ.list.map((x, i) => `<a href="#" data-j="${i}"><span class="dot s${status(x.id)}"></span><span class="mono small">${DELEN.find(d => d.id === x.deel).kort}</span> ${esc(x.v.length > 120 ? x.v.slice(0, 118) + "…" : x.v)}</a>`).join("")}</div>
+  ` : `<div class="card">Geen vragen in deze selectie.</div>`}`;
+  document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { OQ.filter = b.dataset.f; buildOpenList(); renderOpen(); });
+  document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { OQ.mode = b.dataset.m; buildOpenList(); renderOpen(); });
+  document.querySelectorAll("[data-j]").forEach(a => a.onclick = e => { e.preventDefault(); OQ.i = +a.dataset.j; renderOpen(); });
+  if (!q) return;
+  const ta = $("#ans");
+  ta.oninput = () => { S.open[q.id] = Object.assign(S.open[q.id] || {}, {t: ta.value}); save(); };
+  $("#show").onclick = () => showModel(q);
+  $("#prev").onclick = () => { OQ.i--; renderOpen(); };
+  $("#next").onclick = () => { OQ.i++; renderOpen(); };
+  if (st.shown) showModel(q);
+}
+function showModel(q) {
+  const st = S.open[q.id] = S.open[q.id] || {};
+  st.shown = true; st.k = st.k || []; save();
+  const m = $("#model");
+  const draw = () => {
+    const n = st.k.filter(Boolean).length, tot = q.a.length;
+    m.innerHTML = `<div class="model">
+     <div class="qhead"><div class="subkop" style="margin:0">Modelantwoord · vink aan wat je had</div><div class="score">${n}/${tot} punten</div></div>
+     <div style="margin-top:10px">${q.a.map((x, i) => `<label class="chk ${st.k[i] ? "on" : ""}"><input type="checkbox" data-k="${i}" ${st.k[i] ? "checked" : ""}><span>${esc(x)}</span></label>`).join("")}</div>
+     ${q.tip ? `<div class="tip"><b>Examentip:</b> ${esc(q.tip)}</div>` : ""}
+     <div class="subkop">Hoe goed kende je dit?</div>
+     <div class="rate"><button class="r1 ${st.r === 1 ? "on" : ""}" data-r="1">Nog niet</button><button class="r2 ${st.r === 2 ? "on" : ""}" data-r="2">Half</button><button class="r3 ${st.r === 3 ? "on" : ""}" data-r="3">Goed</button></div>
+    </div>`;
+    m.querySelectorAll("[data-k]").forEach(c => c.onchange = () => { st.k[+c.dataset.k] = c.checked; save(); draw(); });
+    m.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
+      st.r = +b.dataset.r; save();
+      if (OQ.i < OQ.list.length - 1) { OQ.i++; renderOpen(); } else draw();
+    });
+  };
+  draw();
+  $("#show").style.display = "none";
+}
+
+// ---------- MEERKEUZE ----------
+let MQ = null;
+function vMC(p) {
+  const f = p[0] || null;
+  if (!f) { renderMCSetup(); return; }
+  let pool;
+  if (f === "vb0" || f === "vb1") pool = MC.filter(q => q.vb === VOORBEELD[+f[2]].titel);
+  else if (f === "all") pool = shuffle(MC.filter(q => !q.vb)).slice(0, 15);
+  else if (f === "fout") pool = shuffle(MC.filter(q => S.mc[q.id] && !S.mc[q.id].ok));
+  else pool = shuffle(MC.filter(q => q.deel === +f));
+  MQ = {pool, i: 0, ok: 0, f, ans: []};
+  renderMC();
+}
+function renderMCSetup() {
+  const fout = MC.filter(q => S.mc[q.id] && !S.mc[q.id].ok).length;
+  $("#view").innerHTML = `<div class="eyebrow">Meerkeuze · 30% van het examen</div>
+  <h1 style="font-size:2rem;margin:6px 0 4px">Meerkeuzevragen</h1>
+  <p class="lead">Elke vraag heeft een uitleg. De officiële voorbeeldexamens van 2025-2026 staan er volledig in, met uitwerking.</p>
+  <div class="subkop">Officiële voorbeeldexamens</div>
+  <div class="grid g3">${VOORBEELD.map((v, k) => `<div class="card"><h3 style="font-size:1.1rem">${v.titel}</h3><p class="small" style="margin:6px 0 12px">${v.vragen.length} vragen met uitwerking</p><a class="btn sm" href="#mc-vb${k}">Start</a></div>`).join("")}</div>
+  <div class="subkop">Per deel</div>
+  <div class="row">${DELEN.map(d => `<a class="btn ghost sm" href="#mc-${d.id}">${d.kort} (${d.mc.length})</a>`).join("")}<a class="btn sm" href="#mc-all">Mix van 15</a>${fout ? `<a class="btn sm ghost" href="#mc-fout" style="color:var(--red)">Herhaal je fouten (${fout})</a>` : ""}</div>`;
+}
+function renderMC() {
+  const q = MQ.pool[MQ.i];
+  if (!q) {
+    $("#view").innerHTML = `<div class="card" style="max-width:640px;margin:0 auto;text-align:center"><div class="eyebrow">Resultaat</div><div class="big">${MQ.ok}/${MQ.pool.length}</div><p class="lead" style="margin:0 auto 18px">${MQ.ok / Math.max(1, MQ.pool.length) >= .7 ? "Sterk. Ga verder met de open vragen." : "Bekijk de uitleg bij je fouten en herhaal ze."}</p><div class="row" style="justify-content:center"><a class="btn" href="#mc">Terug</a><a class="btn ghost" href="#mc-fout">Herhaal fouten</a></div></div>`;
+    return;
+  }
+  $("#view").innerHTML = `<div class="prog"><i style="width:${MQ.i / MQ.pool.length * 100}%"></i></div>
+  <div class="card" style="max-width:760px;margin:0 auto">
+   <div class="deelnum">${q.vb ? q.vb.toUpperCase() : DELEN.find(d => d.id === q.deel).kort.toUpperCase()} · ${MQ.i + 1}/${MQ.pool.length}</div>
+   <div class="q">${esc(q.v)}</div>
+   <div id="opts">${q.o.map((o, i) => `<button class="opt" data-i="${i}"><span class="l">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>
+   <div id="fb"></div>
+  </div>`;
+  document.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+    const i = +b.dataset.i, ok = i === q.c;
+    document.querySelectorAll(".opt").forEach((x, j) => { x.disabled = true; if (j === q.c) x.classList.add("ok"); else if (j === i) x.classList.add("no"); });
+    if (ok) MQ.ok++;
+    S.mc[q.id] = {ok}; save();
+    $("#fb").innerHTML = `<div class="uitleg ${ok ? "" : "no"}"><b>${ok ? "Juist." : "Niet juist."}</b> ${esc(q.u)}</div><div style="text-align:right;margin-top:14px"><button class="btn" id="nx">Volgende →</button></div>`;
+    $("#nx").onclick = () => { MQ.i++; renderMC(); };
+  });
+}
+
+// ---------- GRAFIEKEN ----------
+// lijnen: {m, b} => y = m x + b ; {x} = verticaal ; hidden lijnen enkel voor snijpunten
+const AX = {islm: ["Q", "i"], avaa: ["Q", "P"], geld: ["M/P", "i"], keynes: ["Y", "AV, AA"]};
+const GRAF = {
+ islm_basis: {t: "IS-LM: het evenwicht", steps: [
+  {txt: "De IS-curve daalt: een lagere rente verhoogt de investeringen en via de multiplier de output. Overal op IS is de goederenmarkt in evenwicht (AV = AA).", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}}}]},
+  {txt: "De LM-curve stijgt: meer output betekent een hogere transactiegeldvraag en dus een hogere rente. Overal op LM is de geldmarkt in evenwicht (MV = MA).", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM: {m: .8, b: 10, s: "blue"}}}]},
+  {txt: "In het snijpunt E0 zijn beide markten tegelijk in evenwicht. Links van IS: vraagoverschot op de goederenmarkt; onder LM: vraagoverschot naar geld.", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM: {m: .8, b: 10, s: "blue"}}, pt: [["IS", "LM", "E0", "Q0", "i0"]]}]}
+ ]},
+ islm_G: {t: "IS-LM: expansief budgettair beleid (G ↑)", steps: [
+  {txt: "Uitgangspunt E0: evenwicht op goederen- en geldmarkt bij (Q0, i0).", p: [{ty: "islm", c: {IS0: {m: -1, b: 100, s: "red"}, LM: {m: .8, b: 10, s: "blue"}}, pt: [["IS0", "LM", "E0", "Q0", "i0"]]}]},
+  {txt: "G stijgt: bij elke rente is er meer vraag, dus IS verschuift naar rechts. Bij de oude rente i0 zou de output stijgen tot Q' (volle multiplier). Daar is de goederenmarkt in evenwicht, maar de geldmarkt niet: MV > MA.", p: [{ty: "islm", c: {IS0: {m: -1, b: 100, s: "old"}, IS1: {m: -1, b: 120, s: "red"}, LM: {m: .8, b: 10, s: "blue"}, h: {m: 0, b: 50, hid: 1}}, pt: [["IS0", "LM", "E0", "Q0", "i0"], ["IS1", "h", "", "Q'", ""]]}]},
+  {txt: "Het geldvraagoverschot drijft de rente op (obligaties worden verkocht). De hogere rente verdringt private investeringen: crowding out. Nieuw evenwicht E1 met i1 > i0 en Q0 < Q1 < Q'.", p: [{ty: "islm", c: {IS0: {m: -1, b: 100, s: "old"}, IS1: {m: -1, b: 120, s: "red"}, LM: {m: .8, b: 10, s: "blue"}, h: {m: 0, b: 50, hid: 1}}, pt: [["IS0", "LM", "E0", "Q0", "i0"], ["IS1", "h", "", "Q'", ""], ["IS1", "LM", "E1", "Q1", "i1"]]}]},
+  {txt: "Vergelijk met een steile LM (monetaristen): de rente moet veel sterker stijgen, er is meer crowding out en de output stijgt nauwelijks. Bij een vlakke LM (Keynes) is budgettair beleid dus effectiever.", p: [{ty: "islm", c: {IS0: {m: -1, b: 100, s: "old"}, IS1: {m: -1, b: 120, s: "red"}, LM: {m: 2.5, b: -75, s: "blue", n: "LM steil"}}, pt: [["IS0", "LM", "E0", "Q0", "i0"], ["IS1", "LM", "E2", "Q2", "i2"]]}]}
+ ]},
+ islm_M: {t: "IS-LM: expansief monetair beleid", steps: [
+  {txt: "Uitgangspunt E0.", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM0: {m: .8, b: 10, s: "blue"}}, pt: [["IS", "LM0", "E0", "Q0", "i0"]]}]},
+  {txt: "De centrale bank verhoogt het geldaanbod (bv. lagere reserveratio): bij elke Q is de rente lager, dus LM verschuift naar rechts. Bij Q0 is de geldmarkt in evenwicht bij i', maar dan is AV > AA.", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM0: {m: .8, b: 10, s: "old"}, LM1: {m: .8, b: -6, s: "blue"}, v: {x: 50, hid: 1}}, pt: [["IS", "LM0", "E0", "Q0", "i0"], ["LM1", "v", "", "", "i'"]]}]},
+  {txt: "De lagere rente stimuleert de investeringen; via de multiplier stijgt Q (beweging langs IS). Nieuw evenwicht E1: lagere rente, hogere output. Effectiever bij een vlakke IS (rentegevoelige investeringen).", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM0: {m: .8, b: 10, s: "old"}, LM1: {m: .8, b: -6, s: "blue"}}, pt: [["IS", "LM0", "E0", "Q0", "i0"], ["IS", "LM1", "E1", "Q1", "i1"]]}]}
+ ]},
+ islm_crisis: {t: "IS-LM: financiële crisis 2008", steps: [
+  {txt: "Uitgangspunt E0.", p: [{ty: "islm", c: {IS0: {m: -2, b: 150, s: "red"}, LM0: {m: .8, b: 10, s: "blue"}}, pt: [["IS0", "LM0", "E0", "Q0", "i0"]]}]},
+  {txt: "Credit crunch: banken lenen niet meer uit → LM naar links. Vertrouwen implodeert → IS naar links. Resultaat E1: output stort in, rente daalt.", p: [{ty: "islm", c: {IS0: {m: -2, b: 150, s: "old"}, LM0: {m: .8, b: 10, s: "old"}, IS1: {m: -2, b: 100, s: "red"}, LM1: {m: .8, b: 22, s: "blue"}}, pt: [["IS0", "LM0", "E0", "Q0", "i0"], ["IS1", "LM1", "E1", "Q1", "i1"]]}]},
+  {txt: "De ECB verlaagt de rente tot nul en pompt liquiditeit in de markt, maar banken houden het geld bij de ECB. LM wordt horizontaal op de zero lower bound: liquiditeitsval. De output herstelt nauwelijks.", p: [{ty: "islm", c: {IS1: {m: -2, b: 100, s: "red"}, LM2: {m: 0, b: 5, s: "blue", n: "LM2 (i = 0)"}}, pt: [["IS1", "LM2", "E2", "Q2", ""]]}]},
+  {txt: "Budgettaire stimulus (G ↑, T ↓) verschuift IS naar rechts. Zolang de rente op nul blijft, is er geen crowding out: de volledige multiplier werkt. Timing en mix van beleid zijn essentieel.", p: [{ty: "islm", c: {IS1: {m: -2, b: 100, s: "old"}, IS2: {m: -2, b: 115, s: "red"}, LM2: {m: 0, b: 5, s: "blue", n: "LM2 (i = 0)"}}, pt: [["IS1", "LM2", "E2", "Q2", ""], ["IS2", "LM2", "E3", "Q3", ""]]}]}
+ ]},
+ av_afleiding: {t: "Afleiding van de AV-curve", steps: [
+  {txt: "Bij prijsniveau P0 ligt LM0 en is het IS-LM-evenwicht (Q0, i0). Dat geeft een eerste punt (P0, Q0) op de AV-curve.", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM0: {m: .8, b: 10, s: "blue", n: "LM (P0)"}}, pt: [["IS", "LM0", "E0", "Q0", "i0"]]}, {ty: "avaa", c: {v0: {x: 50, hid: 1}, h0: {m: 0, b: 50, hid: 1}}, pt: [["v0", "h0", "", "Q0", "P0"]]}]},
+  {txt: "P stijgt naar P1: de reële geldhoeveelheid M/P daalt, dus LM verschuift omhoog. De rente stijgt, de investeringen dalen en Q daalt naar Q1. Tweede punt: (P1, Q1).", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM0: {m: .8, b: 10, s: "old", n: "LM (P0)"}, LM1: {m: .8, b: 28, s: "blue", n: "LM (P1)"}}, pt: [["IS", "LM0", "E0", "Q0", "i0"], ["IS", "LM1", "E1", "Q1", "i1"]]}, {ty: "avaa", c: {v0: {x: 50, hid: 1}, h0: {m: 0, b: 50, hid: 1}, v1: {x: 40, hid: 1}, h1: {m: 0, b: 60, hid: 1}}, pt: [["v0", "h0", "", "Q0", "P0"], ["v1", "h1", "", "Q1", "P1"]]}]},
+  {txt: "Verbind alle punten: de AV-curve daalt. Op elke plaats van AV zijn goederen- én geldmarkt in evenwicht. Factoren buiten P (G, T, M, vertrouwen) verschuiven AV.", p: [{ty: "islm", c: {IS: {m: -1, b: 100, s: "red"}, LM0: {m: .8, b: 10, s: "old", n: "LM (P0)"}, LM1: {m: .8, b: 28, s: "blue", n: "LM (P1)"}}, pt: [["IS", "LM0", "E0", "Q0", "i0"], ["IS", "LM1", "E1", "Q1", "i1"]]}, {ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}}, pt: [["AV", "_50", "", "Q0", "P0"], ["AV", "_40", "", "Q1", "P1"]]}]}
+ ]},
+ avaa_demand: {t: "AV-AA: vraagschok (demand-pull inflatie)", steps: [
+  {txt: "Uitgangspunt A: langetermijnevenwicht. AV, AA_KT (P^e = P0) en AA_LT snijden elkaar bij Qn: goederen-, geld- en arbeidsmarkt in evenwicht.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt: {m: .9, b: 5, s: "blue", n: "AA_KT (Pe=P0)"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV", "AAkt", "A", "Qn", "P0"]]}]},
+  {txt: "Het vertrouwen stijgt (of G ↑, M ↑, zwakkere munt): AV verschuift naar rechts. Kortetermijnevenwicht B: Q1 > Qn en P1 > P0. Boom. Nominale lonen liggen vast, dus het reële loon daalt: werknemers zijn slechter af. De arbeidsmarkt is niet in evenwicht.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "old"}, AV2: {m: -1, b: 120, s: "red"}, AAkt: {m: .9, b: 5, s: "blue", n: "AA_KT (Pe=P0)"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV", "AAkt", "A", "", "P0"], ["AV2", "AAkt", "B", "Q1", "P1"]]}]},
+  {txt: "Prijsverwachtingen passen zich aan en werknemers eisen hogere lonen: AA_KT verschuift naar boven/links. Snelheid: traag bij adaptieve verwachtingen, snel bij rationele verwachtingen of automatische loonindexering.", p: [{ty: "avaa", c: {AV2: {m: -1, b: 120, s: "red"}, AAkt: {m: .9, b: 5, s: "old"}, AAm: {m: .9, b: 12, s: "blue", n: "AA_KT (Pe=P1)"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV2", "AAkt", "B", "Q1", "P1"], ["AV2", "AAm", "", "", ""]]}]},
+  {txt: "Langetermijnevenwicht C: terug bij Qn, maar met een hoger prijsniveau P2. Eindresultaat van een vraagschok: enkel inflatie, geen extra output.", p: [{ty: "avaa", c: {AV2: {m: -1, b: 120, s: "red"}, AAkt: {m: .9, b: 5, s: "old"}, AA2: {m: .9, b: 25, s: "blue", n: "AA_KT (Pe=P2)"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV2", "AAkt", "B", "Q1", "P1"], ["AV2", "AA2", "C", "Qn", "P2"]]}]}
+ ]},
+ avaa_productiviteit: {t: "AV-AA: productiviteitsschok (5G-vraag)", steps: [
+  {txt: "Uitgangspunt A: langetermijnevenwicht bij Qn en P0.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt: {m: .9, b: 5, s: "blue", n: "AA_KT"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV", "AAkt", "A", "Qn", "P0"]]}]},
+  {txt: "Hogere productiviteit verlaagt de productiekosten: AA_KT verschuift naar rechts/onder. Omdat de productiecapaciteit structureel stijgt, verschuift ook AA_LT naar rechts (Qn').", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt: {m: .9, b: 5, s: "old"}, AAlt: {x: 50, s: "old"}, AAkt2: {m: .9, b: -10, s: "blue", n: "AA_KT'"}, AAlt2: {x: 62, s: "teal", n: "AA_LT'"}}, pt: [["AV", "AAkt", "A", "Qn", "P0"]]}]},
+  {txt: "Kortetermijnevenwicht B: hogere output, lager prijsniveau. B ligt nog links van de nieuwe AA_LT: geen langetermijnevenwicht, want de arbeidsmarkt is niet in evenwicht.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt: {m: .9, b: 5, s: "old"}, AAlt: {x: 50, s: "old"}, AAkt2: {m: .9, b: -10, s: "blue", n: "AA_KT'"}, AAlt2: {x: 62, s: "teal", n: "AA_LT'"}}, pt: [["AV", "AAkt", "A", "Qn", "P0"], ["AV", "AAkt2", "B", "Q1", "P1"]]}]},
+  {txt: "Verwachtingen en lonen passen zich aan het lagere prijsniveau aan: AA_KT schuift verder naar onder tot C op AA_LT'. Eindresultaat: hoger bbp (Qn') en lager prijspeil. Enkel aanbodbeleid verhoogt de output op lange termijn.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt2: {m: .9, b: -10, s: "old"}, AAkt3: {m: .9, b: -17.8, s: "blue", n: "AA_KT''"}, AAlt2: {x: 62, s: "teal", n: "AA_LT'"}}, pt: [["AV", "AAkt2", "B", "Q1", "P1"], ["AV", "AAkt3", "C", "Qn'", "P2"]]}]}
+ ]},
+ avaa_costpush: {t: "AV-AA: olieschok (cost-push inflatie)", steps: [
+  {txt: "Uitgangspunt A: langetermijnevenwicht.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt: {m: .9, b: 5, s: "blue", n: "AA_KT"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV", "AAkt", "A", "Qn", "P0"]]}]},
+  {txt: "Hogere inputprijzen: AA_KT verschuift naar boven/links. Kortetermijnevenwicht B: hoger prijsniveau én lagere output. Stagflatie.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "red"}, AAkt: {m: .9, b: 5, s: "old"}, AAkt2: {m: .9, b: 20, s: "blue", n: "AA_KT'"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV", "AAkt", "A", "Qn", "P0"], ["AV", "AAkt2", "B", "Q1", "P1"]]}]},
+  {txt: "Dilemma: AV stimuleren herstelt de output maar duwt de prijs nog hoger (AV2 → C). Niets doen: lonen en verwachtingen dalen langzaam en de economie keert traag terug naar A. Is de schok blijvend, dan verschuift ook AA_LT naar links.", p: [{ty: "avaa", c: {AV: {m: -1, b: 100, s: "old"}, AV2: {m: -1, b: 115, s: "red", n: "AV2"}, AAkt2: {m: .9, b: 20, s: "blue", n: "AA_KT'"}, AAlt: {x: 50, s: "teal", n: "AA_LT"}}, pt: [["AV", "AAkt2", "B", "Q1", "P1"], ["AV2", "AAkt2", "C", "Qn", "P2"]]}]}
+ ]},
+ geldmarkt_expansie: {t: "Geldmarkt: monetaire expansie en economisch herstel", steps: [
+  {txt: "Evenwicht E0: het geldaanbod (verticaal, vastgelegd door de centrale bank) snijdt de dalende geldvraag.", p: [{ty: "geld", c: {MV: {m: -1, b: 100, s: "red", n: "MV/P"}, MA: {x: 50, s: "blue", n: "MA/P"}}, pt: [["MV", "MA", "E0", "M0", "i0"]]}]},
+  {txt: "Monetaire expansie: het aanbod verschuift naar rechts. Bij i0 is er een geldaanbodoverschot; men koopt obligaties, de koersen stijgen en de rente daalt tot i1.", p: [{ty: "geld", c: {MV: {m: -1, b: 100, s: "red", n: "MV/P"}, MA: {x: 50, s: "old"}, MA1: {x: 65, s: "blue", n: "MA/P'"}}, pt: [["MV", "MA", "E0", "M0", "i0"], ["MV", "MA1", "E1", "M1", "i1"]]}]},
+  {txt: "Economisch herstel: Q stijgt, dus de transactiegeldvraag stijgt en MV verschuift naar rechts. Vraagoverschot → obligaties verkopen → rente stijgt. De rente is procyclisch.", p: [{ty: "geld", c: {MV: {m: -1, b: 100, s: "old"}, MV1: {m: -1, b: 115, s: "red", n: "MV/P (Q1)"}, MA: {x: 50, s: "blue", n: "MA/P"}}, pt: [["MV", "MA", "E0", "M0", "i0"], ["MV1", "MA", "E1", "", "i1"]]}]}
+ ]},
+ geldmarkt_herstel: {t: "Geldmarkt: aanpassing bij een te lage rente", steps: [
+  {txt: "Bij rente i1 onder het evenwicht is de gevraagde hoeveelheid geld groter dan het aanbod: vraagoverschot.", p: [{ty: "geld", c: {MV: {m: -1, b: 100, s: "red", n: "MV/P"}, MA: {x: 50, s: "blue", n: "MA/P"}, h: {m: 0, b: 35, s: "old", n: ""}}, pt: [["MA", "h", "", "", "i1"], ["MV", "h", "", "vraag", ""]]}]},
+  {txt: "Mensen verkopen obligaties om meer geld aan te houden. De obligatiekoersen dalen, het rendement stijgt: de rente stijgt naar i0 (beweging langs de geldvraagcurve) tot het evenwicht E0 hersteld is.", p: [{ty: "geld", c: {MV: {m: -1, b: 100, s: "red", n: "MV/P"}, MA: {x: 50, s: "blue", n: "MA/P"}}, pt: [["MV", "MA", "E0", "M0", "i0"]]}]}
+ ]},
+ keynes_kruis: {t: "45°-diagram: evenwicht en multiplier", steps: [
+  {txt: "De 45°-lijn toont alle punten waar AV = AA (= Y). De AV-lijn AV = 75 + 0,75Y (C = 25 + 0,75Y en Ī = 50) heeft helling c.", p: [{ty: "keynes", r: 500, c: {L45: {m: 1, b: 0, s: "old", n: "AA = Y (45°)"}, AV: {m: .75, b: 75, s: "red", n: "AV"}}}]},
+  {txt: "Evenwicht E bij Y* = 300. Bij Y = 100 is AV = 150 > AA: voorraden dalen ongewenst en bedrijven produceren meer. Rechts van 300: aanbodoverschot.", p: [{ty: "keynes", r: 500, c: {L45: {m: 1, b: 0, s: "old", n: "AA = Y (45°)"}, AV: {m: .75, b: 75, s: "red", n: "AV"}}, pt: [["L45", "AV", "E", "300", "300"]]}]},
+  {txt: "Ī stijgt met 25: AV schuift 25 omhoog. Nieuw evenwicht bij 400: ΔY = 100 = 25 × 1/(1 − 0,75). Dat is de multiplier van 4.", p: [{ty: "keynes", r: 500, c: {L45: {m: 1, b: 0, s: "old", n: "AA = Y (45°)"}, AV: {m: .75, b: 75, s: "old"}, AV2: {m: .75, b: 100, s: "red", n: "AV'"}}, pt: [["L45", "AV", "E", "300", ""], ["L45", "AV2", "E'", "400", "400"]]}]}
+ ]}
+};
+let G = {id: "islm_G", step: 0};
+const COL = {red: "var(--red)", blue: "var(--blue)", teal: "#1C9AA8", old: "var(--muted)"};
+function inter(a, b, R) {
+  const vx = l => l.x !== undefined;
+  if (typeof b === "string" && b[0] === "_") { const x = +b.slice(1); return [x, a.m * x + a.b]; }
+  if (vx(a) && vx(b)) return null;
+  if (vx(a)) return [a.x, b.m * a.x + b.b];
+  if (vx(b)) return [b.x, a.m * b.x + a.b];
+  if (a.m === b.m) return null;
+  const x = (b.b - a.b) / (a.m - b.m); return [x, a.m * x + a.b];
+}
+function drawPanel(p) {
+  const R = p.r || 100, W = 420, H = 340, L = 46, B = 34, T = 14, Rt = 16;
+  const sx = x => L + x / R * (W - L - Rt), sy = y => H - B - y / R * (H - B - T);
+  const [ax, ay] = AX[p.ty];
+  let o = `<svg class="diag" viewBox="0 0 ${W} ${H}" role="img" aria-label="diagram ${ax}-${ay}">`;
+  o += `<defs><clipPath id="cl${p._k}"><rect x="${L}" y="${T}" width="${W - L - Rt}" height="${H - B - T}"/></clipPath></defs>`;
+  o += `<line x1="${L}" y1="${T - 6}" x2="${L}" y2="${H - B}" stroke="currentColor" stroke-width="1.3" style="color:var(--ink)"/><line x1="${L}" y1="${H - B}" x2="${W - 6}" y2="${H - B}" stroke="currentColor" stroke-width="1.3" style="color:var(--ink)"/>`;
+  o += `<text x="${W - 10}" y="${H - B + 20}" text-anchor="end" font-size="13" font-weight="600">${ax}</text><text x="${L - 8}" y="${T + 2}" text-anchor="end" font-size="13" font-weight="600">${ay}</text>`;
+  const c = p.c || {};
+  Object.entries(c).forEach(([k, l]) => {
+    if (l.hid) return;
+    const col = COL[l.s] || COL.blue, dash = l.s === "old" ? ' stroke-dasharray="6 5"' : "";
+    let x1, y1, x2, y2, lx, ly;
+    if (l.x !== undefined) { x1 = x2 = sx(l.x); y1 = sy(0); y2 = sy(R); lx = x1 + 4; ly = sy(R * .95); }
+    else { x1 = sx(0); y1 = sy(l.b); x2 = sx(R); y2 = sy(l.m * R + l.b);
+      // label nabij rand van het zichtbare deel
+      let xe = l.m < 0 ? Math.min(R * .97, (R * .04 - l.b) / l.m) : l.m > 0 ? Math.min(R * .97, (R * .96 - l.b) / l.m) : R * .8;
+      if (!(xe > 0)) xe = R * .9; lx = sx(xe) + 4; ly = sy(l.m * xe + l.b) - 4; }
+    o += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="2.4"${dash} clip-path="url(#cl${p._k})"/>`;
+    const name = l.n !== undefined ? l.n : k.replace("kt", "_KT").replace("lt", "_LT");
+    if (name) o += `<text x="${Math.min(lx, W - 20)}" y="${Math.max(ly, T + 12)}" font-size="11.5" fill="${col}" style="fill:${col}" font-weight="600" text-anchor="${lx > W - 80 ? "end" : "start"}">${esc(name)}</text>`;
+  });
+  (p.pt || []).forEach(([a, b, n, xl, yl]) => {
+    const P = inter(c[a], typeof b === "string" && b[0] === "_" ? b : c[b], R); if (!P) return;
+    const X = sx(P[0]), Y = sy(P[1]);
+    o += `<line x1="${X}" y1="${Y}" x2="${X}" y2="${H - B}" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="${L}" y1="${Y}" x2="${X}" y2="${Y}" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3"/>`;
+    if (n) o += `<circle cx="${X}" cy="${Y}" r="5" fill="var(--ink)" style="fill:var(--ink)"/><text x="${X + 7}" y="${Y - 7}" font-size="13" font-weight="700">${esc(n)}</text>`;
+    if (xl) o += `<text x="${X}" y="${H - B + 15}" text-anchor="middle" font-size="11">${esc(xl)}</text>`;
+    if (yl) o += `<text x="${L - 5}" y="${Y + 4}" text-anchor="end" font-size="11">${esc(yl)}</text>`;
+  });
+  return o + "</svg>";
+}
+function vGraf(p) {
+  const gk = Object.keys(GRAF); if (p[0] && (GRAF[p[0]] || gk[+p[0]])) { G.id = GRAF[p[0]] ? p[0] : gk[+p[0]]; G.step = 0; }
+  const g = GRAF[G.id], st = g.steps[G.step];
+  const rel = OPEN.filter(q => q.g === G.id);
+  $("#view").innerHTML = `<div class="eyebrow">Grafiektrainer</div><h1 style="font-size:2rem;margin:6px 0 4px">Teken het mee, stap voor stap</h1>
+  <p class="lead">Probeer elke stap eerst zelf op papier te tekenen en te verklaren. Klik daarna verder.</p>
+  <div class="gwrap" style="margin-top:18px">
+   <div class="glist">${Object.entries(GRAF).map(([k, x]) => `<button data-g="${k}" class="${k === G.id ? "on" : ""}">${x.t}</button>`).join("")}</div>
+   <div>
+    <h2 style="font-size:1.35rem">${g.t}</h2>
+    <div class="steps">${g.steps.map((_, i) => `<button data-s="${i}" class="${i === G.step ? "on" : ""}">${i + 1}</button>`).join("")}</div>
+    <div class="panels ${st.p.length === 1 ? "one" : ""}">${st.p.map((pp, k) => drawPanel(Object.assign({_k: k}, pp))).join("")}</div>
+    <p class="steptext" style="margin-top:14px">${esc(st.txt)}</p>
+    <div class="row" style="margin-top:12px"><button class="btn ghost" id="gp" ${G.step === 0 ? "disabled" : ""}>← Vorige stap</button><button class="btn" id="gn" ${G.step >= g.steps.length - 1 ? "disabled" : ""}>Volgende stap →</button></div>
+    ${rel.length ? `<div class="subkop">Open vragen met deze grafiek</div><div class="qlist">${rel.map(q => `<a href="#" data-q="${q.id}"><span class="mono small">${DELEN.find(d => d.id === q.deel).kort}</span> ${esc(q.v)}</a>`).join("")}</div>` : ""}
+   </div>
+  </div>`;
+  document.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { G.id = b.dataset.g; G.step = 0; vGraf([]); });
+  document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { G.step = +b.dataset.s; vGraf([]); });
+  $("#gp").onclick = () => { G.step--; vGraf([]); };
+  $("#gn").onclick = () => { G.step++; vGraf([]); };
+  document.querySelectorAll("[data-q]").forEach(a => a.onclick = e => { e.preventDefault(); OQ.filter = "all"; OQ.mode = "volgorde"; window._goto = a.dataset.q; location.hash = "#open"; });
+}
+
+// ---------- REKENEN ----------
+const nf = (x, d = 2) => isFinite(x) ? x.toLocaleString("nl-BE", {maximumFractionDigits: d, minimumFractionDigits: d}) : "–";
+const CALCS = [
+ {t: "Multiplier en evenwicht (deel 4)", f: [["C0", "Autonome consumptie C0", 25], ["c", "Marginale consumptiequote c", .75], ["I", "Investeringen Ī", 50], ["G", "Overheidsuitgaven Ḡ", 0], ["T0", "Autonome belastingen T0", 0], ["t", "Marginale belastingvoet t", 0], ["X", "Uitvoer X̄", 0], ["Z0", "Autonome invoer Z0", 0], ["z", "Marginale invoerquote z", 0], ["d", "Verandering autonome besteding Δ", 25]],
+  run: v => { const k = 1 / (1 - v.c * (1 - v.t) + v.z), A = v.C0 - v.c * v.T0 + v.I + v.G + v.X - v.Z0;
+   return `Multiplier = 1 / (1 − c(1 − t) + z) = <b>${nf(k, 3)}</b><br>Y* = (C0 − cT0 + Ī + Ḡ + X̄ − Z0) × multiplier = ${nf(A)} × ${nf(k, 3)} = <b>${nf(A * k)}</b><br>ΔY = Δ × multiplier = ${nf(v.d)} × ${nf(k, 3)} = <b>${nf(v.d * k)}</b><br>Begrotingssaldo T − G bij Y*: <b>${nf(v.T0 + v.t * A * k - v.G)}</b>`; }},
+ {t: "Schulddynamiek (deel 6)", f: [["b", "Schuldratio vorig jaar b (% bbp)", 90], ["R", "Rente op de schuld R (%)", 3], ["g", "Groei g (%)", 0], ["p", "Primair tekort pdef (% bbp, overschot = negatief)", 1], ["n", "Aantal jaren projectie", 10]],
+  run: v => { const R = v.R / 100, g = v.g / 100, db = v.p + (R - g) / (1 + g) * v.b, stab = -(R - g) / (1 + g) * v.b;
+   let b = v.b, rows = ""; for (let i = 1; i <= Math.min(30, v.n); i++) { b = v.p + (1 + R) / (1 + g) * b; rows += `<tr><td>Jaar ${i}</td><td>${nf(b, 1)}%</td></tr>`; }
+   return `Δb = pdef + (R − g)/(1 + g) · b = ${nf(v.p)} + (${nf(R, 3)} − ${nf(g, 3)})/${nf(1 + g, 3)} × ${nf(v.b, 1)} = <b>${nf(db)} procentpunt</b><br>Nieuwe schuldratio: <b>${nf(v.b + db)}%</b><br>Primair saldo nodig om te stabiliseren: <b>${stab <= 0 ? "overschot van " + nf(-stab) : "tekort van " + nf(stab)}% bbp</b><br>${R > g ? "R > g: sneeuwbaleffect." : R < g ? "g > R: de schuldratio daalt vanzelf zonder primair tekort." : "R = g: enkel het primair saldo telt."}<table class="t"><tr><th>Projectie</th><th>Schuld/bbp</th></tr>${rows}</table>`; }},
+ {t: "NHW en IRR (deel 2)", f: [["I0", "Investering vandaag", 50], ["cf", "Cashflows jaar 1, 2, ... (gescheiden door ;)", "20; 30; 45", 1], ["r", "Discontovoet (%)", 10]],
+  run: v => { const cf = String(v.cf).split(";").map(x => parseFloat(x.replace(",", "."))).filter(isFinite);
+   const npv = r => -v.I0 + cf.reduce((s, c, i) => s + c / Math.pow(1 + r, i + 1), 0);
+   let lo = -.99, hi = 10, irr = NaN; if (npv(lo) * npv(hi) < 0) { for (let k = 0; k < 200; k++) { const m = (lo + hi) / 2; if (npv(lo) * npv(m) <= 0) hi = m; else lo = m; } irr = (lo + hi) / 2; }
+   const n = npv(v.r / 100);
+   return `NHW = −${nf(v.I0)} ${cf.map((c, i) => `+ ${nf(c)}/${nf(1 + v.r / 100, 2)}${i ? "^" + (i + 1) : ""}`).join(" ")} = <b>${nf(n, 3)}</b> → ${n > 0 ? "uitvoeren" : "niet uitvoeren"}<br>IRR = <b>${nf(irr * 100, 1)}%</b> (discontovoet waarvoor NHW = 0)`; }},
+ {t: "Geldaanbod en multiplier (deel 3)", f: [["k", "Cashvoorkeur κ = CH/D", .2], ["phi", "Reserveratio φ = BR/D", .1], ["dMB", "Verandering geldbasis ΔMB", 100]],
+  run: v => { const mm = (v.k + 1) / (v.k + v.phi);
+   return `Geldbasismultiplier mm = (κ + 1)/(κ + φ) = <b>${nf(mm, 3)}</b><br>ΔM^s = mm × ΔMB = <b>${nf(mm * v.dMB)}</b><br>Zonder cash (κ = 0): depositomultiplier 1/φ = <b>${nf(1 / v.phi, 2)}</b>`; }},
+ {t: "Nominale en reële rente (deel 2)", f: [["Rn", "Nominale rente (%)", 5], ["pe", "Verwachte inflatie (%)", 2], ["p", "Gerealiseerde inflatie (%)", 3]],
+  run: v => `Ex ante reële rente = Rn − π^e = <b>${nf(v.Rn - v.pe)}%</b><br>Ex post reële rente = Rn − π = <b>${nf(v.Rn - v.p)}%</b><br>${v.p > v.pe ? "Inflatie hoger dan verwacht: ontlener wint, uitlener verliest." : v.p < v.pe ? "Inflatie lager dan verwacht: uitlener wint, ontlener verliest." : "Geen herverdeling."}`},
+ {t: "bbp, deflator en groei (deel 1)", f: [["nom", "Nominaal bbp", 504.3], ["re", "Reëel bbp", 451.3], ["re0", "Reëel bbp vorig jaar", 440], ["c0", "Prijsindex vorig jaar", 224.9], ["c1", "Prijsindex dit jaar", 229.6]],
+  run: v => { const g = (v.re - v.re0) / v.re0 * 100;
+   return `bbp-deflator = nominaal / reëel × 100 = <b>${nf(v.nom / v.re * 100)}</b><br>Reële groei = <b>${nf(g)}%</b> → verdubbelingstijd ≈ 70/g = <b>${nf(70 / g, 1)} jaar</b><br>Inflatie = (CPI_t − CPI_t−1)/CPI_t−1 = <b>${nf((v.c1 - v.c0) / v.c0 * 100)}%</b>`; }}
+];
+function vCalc() {
+  $("#view").innerHTML = `<div class="eyebrow">Rekenoefeningen</div><h1 style="font-size:2rem;margin:6px 0 4px">Controleer je berekeningen</h1>
+  <p class="lead">Los eerst zelf op met de formule, vul daarna je gegevens in om te controleren. Elke uitkomst toont de tussenstappen zoals je ze op het examen opschrijft.</p>
+  <div class="grid g2" style="margin-top:20px">${CALCS.map((c, i) => `<div class="card calc" data-c="${i}"><h3 style="font-size:1.1rem;margin-bottom:12px">${c.t}</h3>
+   ${c.f.map(([k, l, d, w]) => `<label>${l}<input ${w ? 'class="wide"' : 'type="number" step="any"'} data-k="${k}" value="${d}"></label>`).join("")}
+   <div class="res"></div></div>`).join("")}</div>`;
+  document.querySelectorAll(".calc").forEach(el => {
+    const c = CALCS[+el.dataset.c];
+    const run = () => { const v = {}; el.querySelectorAll("input").forEach(i => v[i.dataset.k] = i.type === "number" ? parseFloat(i.value) || 0 : i.value); el.querySelector(".res").innerHTML = c.run(v); };
+    el.querySelectorAll("input").forEach(i => i.oninput = run); run();
+  });
+}
+
+// ---------- EXAMEN ----------
+let EX = null;
+function vExam() {
+  if (EX && !EX.done) { renderExam(); return; }
+  const hist = S.exams.slice(-5).reverse();
+  $("#view").innerHTML = `<div class="eyebrow">Examensimulatie</div><h1 style="font-size:2rem;margin:6px 0 4px">Proefexamen op 20 punten</h1>
+  <p class="lead">4 open vragen (3,5 punten elk = 70%) en 6 meerkeuzevragen (1 punt elk = 30%). Schrijf je antwoorden, verbeter daarna zelf de open vragen met de scoringslijst.</p>
+  <div class="card" style="max-width:640px;margin-top:20px">
+   <div class="subkop" style="margin-top:0">Leerstof</div>
+   <div class="pills" id="exsel" style="margin-top:0"><button class="pill on" data-x="all">Alle delen</button><button class="pill" data-x="1-4">Delen 1-4</button><button class="pill" data-x="5-6">Delen 5-6</button></div>
+   <div class="subkop">Tijd</div>
+   <div class="pills" id="extime" style="margin-top:0"><button class="pill" data-t="0">Geen timer</button><button class="pill on" data-t="45">45 minuten</button><button class="pill" data-t="90">90 minuten</button></div>
+   <button class="btn" id="exgo" style="margin-top:6px">Start proefexamen</button>
+  </div>
+  ${hist.length ? `<div class="subkop">Vorige proefexamens</div><table class="t" style="max-width:640px"><tr><th>Datum</th><th>Open (/14)</th><th>MC (/6)</th><th>Totaal</th></tr>${hist.map(h => `<tr><td>${new Date(h.d).toLocaleDateString("nl-BE")}</td><td>${nf(h.o, 1)}</td><td>${h.m}</td><td><b>${nf(h.score, 1)}</b></td></tr>`).join("")}</table>` : ""}`;
+  let sel = "all", tm = 45;
+  document.querySelectorAll("[data-x]").forEach(b => b.onclick = () => { sel = b.dataset.x; document.querySelectorAll("[data-x]").forEach(x => x.classList.toggle("on", x === b)); });
+  document.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { tm = +b.dataset.t; document.querySelectorAll("[data-t]").forEach(x => x.classList.toggle("on", x === b)); });
+  $("#exgo").onclick = () => {
+    const inS = d => sel === "all" || (sel === "1-4" ? d <= 4 : d >= 5);
+    const open = shuffle(OPEN.filter(q => inS(q.deel))).slice(0, 4);
+    const mc = shuffle(MC.filter(q => !q.vb && inS(q.deel))).slice(0, 6);
+    EX = {open, mc, ans: {}, mcA: {}, end: tm ? Date.now() + tm * 60000 : 0, phase: "write", k: {}, done: false};
+    renderExam();
+  };
+}
+function renderExam() {
+  const grading = EX.phase === "grade";
+  $("#view").innerHTML = `<div class="qhead" style="margin-bottom:16px"><div><div class="eyebrow">Proefexamen</div><h1 style="font-size:1.7rem;margin-top:4px">${grading ? "Verbeter je open vragen" : "Beantwoord alle vragen"}</h1></div>${!grading && EX.end ? `<div class="timer" id="tm"></div>` : ""}</div>
+  ${EX.open.map((q, i) => `<div class="card examq"><div class="qhead"><span class="tag open">OPEN · 3,5 PUNTEN</span><span class="small">${DELEN.find(d => d.id === q.deel).kort}</span></div><div class="q" style="font-size:1.15rem">${i + 1}. ${esc(q.v)}</div>
+   ${grading ? `<div class="small" style="white-space:pre-wrap;background:var(--card-2);padding:10px 12px;border-radius:8px;margin-bottom:12px">${esc(EX.ans[i] || "(geen antwoord)")}</div>
+    ${q.a.map((x, j) => `<label class="chk ${EX.k[i + "-" + j] ? "on" : ""}"><input type="checkbox" data-ek="${i}-${j}" ${EX.k[i + "-" + j] ? "checked" : ""}><span>${esc(x)}</span></label>`).join("")}${q.tip ? `<div class="tip">${esc(q.tip)}</div>` : ""}`
+   : `<textarea data-ea="${i}" placeholder="Jouw antwoord">${esc(EX.ans[i] || "")}</textarea>`}</div>`).join("")}
+  ${EX.mc.map((q, i) => `<div class="card examq"><span class="tag mc">MC · 1 PUNT</span><div class="q" style="font-size:1.1rem">${i + 5}. ${esc(q.v)}</div>
+   ${q.o.map((o, j) => { let cl = ""; if (grading) { if (j === q.c) cl = "ok"; else if (EX.mcA[i] === j) cl = "no"; } else if (EX.mcA[i] === j) cl = "on"; return `<button class="opt ${cl}" data-em="${i}-${j}" ${grading ? "disabled" : ""} style="${cl === "on" ? "border-color:var(--blue);background:var(--blue-soft)" : ""}"><span class="l">${"ABCD"[j]}</span><span>${esc(o)}</span></button>`; }).join("")}
+   ${grading ? `<div class="uitleg ${EX.mcA[i] === q.c ? "" : "no"}">${esc(q.u)}</div>` : ""}</div>`).join("")}
+  <div class="row" style="justify-content:flex-end">${grading ? `<button class="btn" id="exfin">Bereken mijn score</button>` : `<button class="btn" id="exsub">Indienen en verbeteren</button>`}</div>`;
+  document.querySelectorAll("[data-ea]").forEach(t => t.oninput = () => EX.ans[+t.dataset.ea] = t.value);
+  document.querySelectorAll("[data-em]").forEach(b => b.onclick = () => { const [i, j] = b.dataset.em.split("-").map(Number); EX.mcA[i] = j; document.querySelectorAll(`[data-em^="${i}-"]`).forEach(x => { const on = x === b; x.style.borderColor = on ? "var(--blue)" : ""; x.style.background = on ? "var(--blue-soft)" : ""; }); });
+  document.querySelectorAll("[data-ek]").forEach(c => c.onchange = () => { EX.k[c.dataset.ek] = c.checked; c.closest(".chk").classList.toggle("on", c.checked); });
+  const sub = () => { clearInterval(window._timer); EX.phase = "grade"; renderExam(); };
+  if ($("#exsub")) $("#exsub").onclick = () => { if (confirmLike()) sub(); };
+  if ($("#exfin")) $("#exfin").onclick = finishExam;
+  if (!grading && EX.end) {
+    const tick = () => { const r = Math.max(0, EX.end - Date.now()), m = Math.floor(r / 60000), s = Math.floor(r / 1000) % 60; const el = $("#tm"); if (el) { el.textContent = `${m}:${String(s).padStart(2, "0")}`; el.style.color = r < 300000 ? "var(--red)" : ""; } if (r <= 0) sub(); };
+    tick(); window._timer = setInterval(tick, 1000);
+  }
+}
+function confirmLike() { return true; }
+function finishExam() {
+  let o = 0; EX.open.forEach((q, i) => { const n = q.a.filter((_, j) => EX.k[i + "-" + j]).length; o += n / q.a.length * 3.5; });
+  const m = EX.mc.filter((q, i) => EX.mcA[i] === q.c).length;
+  EX.mc.forEach((q, i) => { S.mc[q.id] = {ok: EX.mcA[i] === q.c}; });
+  const score = o + m; S.exams.push({d: Date.now(), o, m, score}); save(); EX.done = true;
+  $("#view").innerHTML = `<div class="card" style="max-width:640px;margin:0 auto;text-align:center"><div class="eyebrow">Resultaat proefexamen</div><div class="big">${nf(score, 1)}/20</div>
+   <p class="small">Open vragen ${nf(o, 1)}/14 · Meerkeuze ${m}/6</p>
+   <p class="lead" style="margin:14px auto 20px">${score >= 14 ? "Klaar voor het examen. Blijf herhalen met 'zwakste eerst'." : score >= 10 ? "Geslaagd, maar er zit meer in. Oefen de open vragen die je als 'half' of 'nog niet' markeerde." : "Focus op het stramien voor open vragen: definitie, mechanisme, grafiek, besluit."}</p>
+   <div class="row" style="justify-content:center"><a class="btn" href="#open">Oefen open vragen</a><button class="btn ghost" id="again">Nieuw proefexamen</button></div></div>`;
+  $("#again").onclick = () => { EX = null; vExam(); };
+}
+
+route();
+</script>
+</body>
+</html>
